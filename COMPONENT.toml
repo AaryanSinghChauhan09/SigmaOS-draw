@@ -2,3 +2,9 @@
 name = "SigmaOS-draw"
 tier = 3
 description = "Simple raster drawing app"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-craft-vector"
+date = "2026-12-07"
+note = "Thin scaffold/placeholder consolidated into SigmaOS-craft-vector (working implementation); repo archived (reversible via unarchive)."
