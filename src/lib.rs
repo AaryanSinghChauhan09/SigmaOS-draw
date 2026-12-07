@@ -12,7 +12,13 @@ pub struct DrawCanvas {
 
 impl DrawCanvas {
     pub fn new(w: u32, h: u32) -> Self {
-        Self { dim: CanvasDimension { width: w, height: h }, background_hex: "#ffffff".into() }
+        Self {
+            dim: CanvasDimension {
+                width: w,
+                height: h,
+            },
+            background_hex: "#ffffff".into(),
+        }
     }
 }
 
