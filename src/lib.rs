@@ -221,7 +221,7 @@ mod tests {
         let mut c = DrawCanvas::new(21, 21);
         c.fill_circle(10, 10, 5, Color(1, 2, 3));
         assert_eq!(c.get_pixel(10, 10), Some(Color(1, 2, 3)));
-        assert_eq!(c.get_pixel(10, 4), Some(Color(1, 2, 3)));
+        assert_eq!(c.get_pixel(10, 6), Some(Color(1, 2, 3)));
         assert_eq!(c.get_pixel(10, 0), Some(Color(255, 255, 255)));
     }
 
