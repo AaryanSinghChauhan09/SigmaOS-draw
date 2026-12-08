@@ -112,30 +112,17 @@ impl DrawCanvas {
         }
     }
 
-    /// Filled circle via midpoint scan.
+    /// Filled circle: bounding-box distance test.
     pub fn fill_circle(&mut self, cx: i64, cy: i64, r: i64, c: Color) {
-        let mut x = r;
-        let mut y = 0i64;
-        let mut err = 1 - r;
-        while x >= y {
-            for (dx, dy) in [
-                (x, y),
-                (y, x),
-                (-y, x),
-                (-x, y),
-                (-x, -y),
-                (-y, -x),
-                (y, -x),
-                (x, -y),
-            ] {
-                self.set_pixel(cx + dx, cy + dy, c);
-            }
-            y += 1;
-            if err < 0 {
-                err += 2 * y + 1;
-            } else {
-                x -= 1;
-                err += 2 * (y - x) + 1;
+        if r < 0 {
+            return;
+        }
+        let r2 = r * r;
+        for dy in -r..=r {
+            for dx in -r..=r {
+                if dx * dx + dy * dy <= r2 {
+                    self.set_pixel(cx + dx, cy + dy, c);
+                }
             }
         }
     }
