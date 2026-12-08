@@ -176,6 +176,7 @@ impl DrawCanvas {
     }
 }
 
+#[allow(clippy::too_many_arguments)]
 fn point_in_tri(px: i64, py: i64, x1: i64, y1: i64, x2: i64, y2: i64, x3: i64, y3: i64) -> bool {
     let d1 = (px - x2) * (y1 - y2) - (x1 - x2) * (py - y2);
     let d2 = (px - x3) * (y2 - y3) - (x2 - x3) * (py - y3);

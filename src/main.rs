@@ -15,7 +15,7 @@ fn main() {
         Color::from_hex("#f472b6").unwrap(),
     );
     let ppm = c.to_ppm();
-    if let Ok(path) = std::env::args().nth(1) {
+    if let Some(path) = std::env::args().nth(1) {
         std::fs::write(&path, &ppm).unwrap();
         println!("wrote {path} ({} bytes)", ppm.len());
     } else {
