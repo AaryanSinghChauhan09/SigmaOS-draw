@@ -1,6 +1,6 @@
 ---
 name: sigmaos-draw-maintenance
-description: Maintain SigmaOS-draw (system): Simple raster drawing app
+description: "Maintain SigmaOS-draw (system): Simple raster drawing app"
 ---
 
 # SigmaOS-draw Maintenance & Parity Skill
