@@ -2,6 +2,7 @@
 name = "SigmaOS-draw"
 tier = 3
 description = "Simple raster drawing app"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [consolidation]
