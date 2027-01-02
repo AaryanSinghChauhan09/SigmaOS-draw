@@ -4,6 +4,7 @@
 //! rectangles/circles/triangles, hex color parsing, and PPM
 //! export. Inspired by software rasterizers and netpbm.
 
+#![forbid(unsafe_code)]
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub struct Color(pub u8, pub u8, pub u8);
 
