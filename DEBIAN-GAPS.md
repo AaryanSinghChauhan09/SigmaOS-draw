@@ -11,12 +11,11 @@
 - **Tests (`tests/` or inline):** Present
 - **CI Workflows (`.github/workflows/`):** Present
 - **Wiki Staging (`wiki/Home.md`):** Present
-- **Rust Memory Safety:** Missing `#![forbid(unsafe_code)]`
+- **Rust Memory Safety:** Enforced (`#![forbid(unsafe_code)]`)
 - **Next Declared Milestone:** None declared
 
 ## Gaps to Fill for Full Debian Distribution Parity
 
-- [ ] **Enforce `#![forbid(unsafe_code)]`:** Add `#![forbid(unsafe_code)]` to `src/lib.rs` and `src/main.rs`.
 - [ ] **Clean-room `piuparts` & `autopkgtest` (DEP-8):** Verify install -> upgrade -> purge lifecycle in a clean `debian:trixie` chroot (`piuparts`) and add `debian/tests/control` smoke tests.
 - [ ] **Reproducible build & multiarch parity:** Verify deterministic output with pinned `SOURCE_DATE_EPOCH` and cross-build parity for both `amd64` and `arm64`.
 
