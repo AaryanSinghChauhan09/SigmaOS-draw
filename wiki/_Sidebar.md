@@ -1,6 +1,7 @@
 ## SigmaOS-draw
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-draw — Development Plan
 - [draw_Wiki](draw_Wiki.md) — SigmaOS-draw Component Wiki
 
 ## Fleet
